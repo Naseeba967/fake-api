@@ -1,4 +1,22 @@
 {
-"
-  
+    "books": [
+        {
+            "id": 1,
+            "title": "To Kill a Mockingbird",
+},
+        {
+            "id": 2,
+            "title": "1984",
+        }
+    ],
+    "authors": [
+        {
+            "id": 1,
+            "name": "Harper Lee",
+        },
+        {
+            "id": 2,
+            "name": "George Orwell",
+        }
+    ]
 }
